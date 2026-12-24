@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Katro</string>
+    <string name="nav_apk_xapk">APK / XAPK</string>
+    <string name="nav_flash">Flash</string>
+    <string name="nav_system_wipe">System &amp; Wipe</string>
+    <string name="nav_terminal">Terminal</string>
+    <string name="root_not_detected">Root: Not detected</string>
+    <string name="action_appearance">Настройки внешнего вида</string>
+    <string name="action_back">Назад</string>
+    <string name="action_copy">Копировать</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_confirm">Подтвердить</string>
+    <string name="action_close">Закрыть</string>
+    <string name="action_refresh">Обновить</string>
+    <string name="action_search">Поиск</string>
+</resources>

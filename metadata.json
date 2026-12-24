@@ -1,0 +1,6 @@
+{
+  "name": "Katro",
+  "description": "Единое приложение Katro с выбором при запуске: KatroFlash (Root-прошивальщик, APK/XAPK, Flash, super, терминал) и KatroDroid (симулятор Tecno Pova 7 Neo с прошивками, TWRP/OrangeFox/PBRP, Root, браузером и Katro AI).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
